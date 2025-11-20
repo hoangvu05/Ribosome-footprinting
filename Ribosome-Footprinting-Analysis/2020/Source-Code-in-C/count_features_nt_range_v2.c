@@ -33,7 +33,7 @@ int main(int argc, char* argv[]){
 		int pos;
 		char name[50];
 	};
-	
+
 	struct index *fi;
 	
 	/* OPEN FILES, INITIALIZE*/
